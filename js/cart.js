@@ -1,0 +1,3 @@
+/* Xenro — cart & wishlist UI */
+function cartUI(){const ids=Object.keys(cart);let n=0,t=0;$('#cl').innerHTML=ids.length?ids.map(id=>{const p=P.find(x=>x.id==id),c=cart[id];n+=c;t+=c*p.p;return `<div class="ci"><img src="${IMG[p.i]}" alt=""><div><b>${p.n}</b><small>${tk(p.p)}</small><span class="qt"><button data-m="${id}" aria-label="Decrease">−</button>${c}<button data-pl="${id}" aria-label="Increase">+</button></span></div><button data-r="${id}" aria-label="Remove">${ic('return','style="width:18px"')}</button></div>`}).join(''):'<p>Your cart is empty.</p>';
+$('#cc').textContent=n;$('#ct').textContent=tk(t);$('#wc').textContent=wish.size}

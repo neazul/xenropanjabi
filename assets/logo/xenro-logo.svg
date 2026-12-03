@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-labelledby="title">
+<title id="title">Xenro — Tradition in Every Stitch</title>
+<g fill="none" stroke="#29160F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 20 L72 100 M72 20 L22 100"/>
+<path d="M17 20 L77 20 M17 100 L77 100" opacity=".45"/>
+</g>
+<text x="100" y="75" fill="#29160F" font-family="Georgia,serif" font-size="66" font-weight="bold">Xenro</text>
+<text x="103" y="105" fill="#91451F" font-family="Arial,sans-serif" font-size="17" letter-spacing="1.2">TRADITION IN EVERY STITCH</text>
+</svg>
